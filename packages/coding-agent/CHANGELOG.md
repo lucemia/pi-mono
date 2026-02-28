@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- How-tos: planning templates with folder structure like skills. When the agent starts a task, relevant how-tos are matched by keyword overlap and injected as planning guidance. Locations: `~/.pi/agent/how-tos/`, `.pi/how-tos/`, `.agents/how-tos/`. Includes `how-to-plan` extension and `loadHowTos`, `findRelevantHowTos` exports. Settings: `howTos` array for additional paths.
+
 ## [0.55.1] - 2026-02-26
 
 ### New Features
